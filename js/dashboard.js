@@ -134,7 +134,6 @@
   // re-reveal cards the visitor had collapsed (or re-collapse ones they'd explicitly expanded,
   // see DASH_EXPANDED in js/demo.js).
   if(typeof demoCollapseDashboardExtras==='function')demoCollapseDashboardExtras();
-  if(typeof dtCtaInit==='function')dtCtaInit();
 
   updateBadges();
 }

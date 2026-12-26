@@ -126,26 +126,3 @@ window.addEventListener('load', () => {
   if (dtDismissedBefore()) return;
   setTimeout(() => { if (!dtDismissedBefore()) dtStart(); }, 1400);
 });
-
-// ══════════════════════════════════════════════
-// END-OF-DEMO CTA — dismissible card near the bottom of the Dashboard (see the
-// #demo-cta-card markup in index.html). Demo-only, localStorage-persisted dismissal, same
-// "don't nag" rule as the guided tour above.
-// ══════════════════════════════════════════════
-const DEMO_CTA_DISMISS_KEY = 'ato_demo_cta_dismissed';
-function dtCtaDismissedBefore() {
-  try { return localStorage.getItem(DEMO_CTA_DISMISS_KEY) === '1'; } catch (e) { return false; }
-}
-function dtCtaInit() {
-  const card = document.getElementById('demo-cta-card');
-  if (!card || dtCtaDismissedBefore()) return;
-  card.style.display = '';
-  const dismissBtn = document.getElementById('demo-cta-dismiss');
-  if (dismissBtn && !dismissBtn._wired) {
-    dismissBtn._wired = true;
-    dismissBtn.onclick = () => {
-      try { localStorage.setItem(DEMO_CTA_DISMISS_KEY, '1'); } catch (e) { /* ignore */ }
-      card.style.display = 'none';
-    };
-  }
-}

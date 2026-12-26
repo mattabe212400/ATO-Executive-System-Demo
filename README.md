@@ -146,7 +146,7 @@ The demo auto-signs in as **James Mitchell, President of Epsilon Chapter at Over
 | Auth | Firebase Authentication + a position-based RBAC layer (`DEFAULT_POSITIONS`) |
 | Hosting | Vercel |
 | Data Layer | LocalStorage offline cache + Firestore real-time sync (production only) |
-| Architecture | Single-page app, 26 modules, no build step |
+| Architecture | Single-page app, 27 modules, no build step |
 
 No npm, no build tools, no framework. Loads instantly from a single `index.html`.
 
@@ -154,7 +154,7 @@ No npm, no build tools, no framework. Loads instantly from a single `index.html`
 
 ## Skills Demonstrated
 
-- **System design**: 26-module SPA built around a single `D{}` global data store with modular render functions and a debounced batched save layer
+- **System design**: 27-module SPA built around a single `D{}` global data store with modular render functions and a debounced batched save layer
 - **Role-based access control**: 15 officer positions plus a read-only general-member role, with two-layer RBAC: a per-position page/permission matrix drives sidebar visibility, and per-feature `canEditPage()`/`isLeadUser()` guards drive in-page button rendering and write protection
 - **Data modeling**: members, events, attendance, finance, judicial, and recruitment all relationally linked by member ID; no ORM, pure object references. Social Events, Philanthropy, and Community Service all read their event lists from one shared calendar (`type`-filtered) instead of keeping separate copies, so a change is never out of sync across pages
 - **Data import & validation**: client-side CSV parsing with fuzzy column-name matching, add/update merge logic against the existing roster, and a pre-commit preview across Members, Academics, Tasks, and the Peer Mentor Program's weekly agenda
