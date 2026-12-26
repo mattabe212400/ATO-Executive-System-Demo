@@ -48,7 +48,7 @@ This repo is the actual production frontend, running against fictional seed data
 | **Chaplain Hub** | Devotionals log, Brotherhood Events Tracker with a 4-column drag-and-drop planning board (Idea → Planning → Scheduled → Completed) (those events live on the shared Calendar, not a separate copy) and the preserved ritual checklist |
 | **New Member Education** | Progress tracker against configurable requirements (driven by membership status, not class year), education-session scheduling with attendance, plus a full **Peer Mentor Program**: mentor-group cards, mentor/new-member assignment, and a CSV-importable week-by-week mentor agenda |
 | **Social Events** | Event list plus a per-event workspace (Overview, Checklist, Budget, Vendors, Formal Details tabs) covering venue/transportation/lodging/catering/entertainment/security and budget vs. actual; general members get a read-only view |
-| **Health Scorecard** | Composite chapter health across 8 weighted dimensions (attendance, tasks, academics, accountability, finances, recruitment, community service, alumni), with historical trend |
+| **Health Scorecard** | Composite chapter health across 7 weighted dimensions (attendance, tasks, academics, accountability, finances, recruitment, community service), with historical trend |
 | **Transition Hub** | Role handoff docs for all 15 officer positions: responsibilities, recurring tasks, key contacts, "wish I knew" notes |
 | **Reports** | Exportable summaries: semester report, officer report, financial report, attendance report |
 | **Files & Documents** | Position-based folder storage, chapter-wide document library, per-committee file spaces |
